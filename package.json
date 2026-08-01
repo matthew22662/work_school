@@ -1,0 +1,14 @@
+{
+  "name": "class7-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Интерактивный учебник и ИИ-помощник для 7 класса",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/data.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
